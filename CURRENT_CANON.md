@@ -5,6 +5,10 @@ Date: 2026-08-15
 
 This file is the first-stop answer to “what is currently live?” It excludes correction history. Frozen preregistrations and archival releases remain authoritative for what they actually froze, but they do not override the present claim boundary.
 
+For the single cross-repository view of the philosophy core, empirical record,
+stopped method route and reopening conditions, see the
+[Whole-Theory Claim Map](WHOLE_THEORY_CLAIM_MAP.md).
+
 ## Current Verdict
 
 VOT / The Pleasure Order is a testable research program, not a validated distinct theory. Its measurable order operator was absorbed by a prediction-error comparator across four open EMA datasets. The remaining collapse-gate wager is un-run. The core claim is therefore undecided and presently trends toward synthesis/redescription rather than distinctiveness.
@@ -64,10 +68,11 @@ safe development route without activating 2B or authorizing recruitment.
 ## Reading Order
 
 1. this file;
-2. [Core Claim Test Contract](CORE_CLAIM_TEST_CONTRACT.md);
-3. [Claim Boundary](CLAIM_BOUNDARY.md);
-4. [Bridge Specification](BRIDGE_SPEC.md) and [Candidate 2R](CANDIDATE2R_DIRECTIONAL_BRIDGE_SPEC.md);
-5. [Amendment 2A](AMENDMENT_2A_GOVERNANCE_RULES.md), the
+2. [Whole-Theory Claim Map](WHOLE_THEORY_CLAIM_MAP.md);
+3. [Core Claim Test Contract](CORE_CLAIM_TEST_CONTRACT.md);
+4. [Claim Boundary](CLAIM_BOUNDARY.md);
+5. [Bridge Specification](BRIDGE_SPEC.md) and [Candidate 2R](CANDIDATE2R_DIRECTIONAL_BRIDGE_SPEC.md);
+6. [Amendment 2A](AMENDMENT_2A_GOVERNANCE_RULES.md), the
    [Amendment 2B template](AMENDMENT_2B_EXECUTION_ANNEX.md), the
    [Amendment 2 Readiness Audit](AMENDMENT2_READINESS_AUDIT_2026-08-15.md), the
    [Prospective Study Protocol](AMENDMENT2_PROSPECTIVE_STUDY_PROTOCOL.md), the
@@ -76,4 +81,4 @@ safe development route without activating 2B or authorizing recruitment.
    [Dataset Eligibility Protocol](AMENDMENT2_DATA_ELIGIBILITY_PROTOCOL.md),
    [dated Search Log](AMENDMENT2_DATA_SEARCH_LOG_2026-08-15.md), and
    [Data Preflight](AMENDMENT2_DATA_PREFLIGHT.md);
-6. the frozen [Generic-Tipping Preregistration](PREREGISTRATION_TIPPING_DISCRIMINATOR_v0.2.md), read with its amendments and present limitations.
+7. the frozen [Generic-Tipping Preregistration](PREREGISTRATION_TIPPING_DISCRIMINATOR_v0.2.md), read with its amendments and present limitations.

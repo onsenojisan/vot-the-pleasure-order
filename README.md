@@ -6,7 +6,7 @@ It is not dedicated to a single Zenodo record. It keeps public-facing definition
 
 ## Current Status
 
-Valence Order Theory / The Pleasure Order is a coherent, testable research program, not a validated theory. On current evidence it reads as a structured redescription of nearby frameworks. Its remaining collapse-gate wager is preregistered and frozen but, as of 2026-08-15, un-run; even a positive D4 result would be structural evidence only, not sufficient support for the core claim. Start with [Current Canon](CURRENT_CANON.md).
+Valence Order Theory / The Pleasure Order is a coherent, testable research program, not a validated theory. On current evidence it reads as a structured redescription of nearby frameworks. Its remaining collapse-gate wager is preregistered and frozen but, as of 2026-08-15, un-run; even a positive D4 result would be structural evidence only, not sufficient support for the core claim. Start with [Current Canon](CURRENT_CANON.md), then use the [Whole-Theory Claim Map](WHOLE_THEORY_CLAIM_MAP.md) for the cross-repository view.
 
 Current claim level:
 
@@ -39,6 +39,7 @@ The theory does not currently identify felt consonance, a structural C-rate, or 
 
 - [Reader Guide](READER_GUIDE.md)
 - [Current Canon](CURRENT_CANON.md)
+- [Whole-Theory Claim Map](WHOLE_THEORY_CLAIM_MAP.md)
 - [Core Claim Test Contract](CORE_CLAIM_TEST_CONTRACT.md)
 - [Terminology Contract](TERMINOLOGY_CONTRACT.md)
 - [Current Status](CURRENT_STATUS.md)
