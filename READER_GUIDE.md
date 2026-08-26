@@ -115,6 +115,7 @@ Do not cite any record as proving VOT, proving The Pleasure Order, directly meas
 |---|---|
 | [README](README.md) | Public landing page and short repository orientation. |
 | [Current Canon](CURRENT_CANON.md) | Current-only verdict, live claim matrix, terminology, and reading order. |
+| [Whole-Theory Claim Map](WHOLE_THEORY_CLAIM_MAP.md) | Cross-repository map of maintained, retracted, absorbed, untested and stopped claims, plus reopening conditions. |
 | [Core Claim Test Contract](CORE_CLAIM_TEST_CONTRACT.md) | Central estimand, S1–S4 claim units, and allowed evidence dispositions. |
 | [Terminology Contract](TERMINOLOGY_CONTRACT.md) | Current separation of appearance, structure, Ω estimands, and value. |
 | [Current Status](CURRENT_STATUS.md) | Current public status, strongest safe claim, and next decisive tests. |
