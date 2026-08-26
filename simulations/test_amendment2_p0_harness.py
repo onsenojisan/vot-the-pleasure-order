@@ -8,10 +8,12 @@ from pathlib import Path
 from simulations.amendment2_p0_harness import (
     ENGINE_STATUS,
     P0Model,
+    _fold_admissible,
     _group_rows,
     _policy_log_probability,
     build_audit,
     fit_latent_dynamics,
+    run_registry,
     run_p0_replicate,
     split_transitions,
     generate_scenario,
@@ -87,6 +89,23 @@ class P0HarnessTests(unittest.TestCase):
         one = _policy_log_probability(model, unit_rows, 0, row.y, model.observation_sd**2)
         self.assertAlmostEqual(forced_three, one)
 
+    def test_r6_fold_admissibility_requires_group_and_mean_geometry(self):
+        model = P0Model(
+            model_id="R6",
+            coefficients={
+                "0": [0.0, 1.1, 0.1, 0.0, 0.0],
+                "1": [0.0, 1.1, 0.1, 0.0, 0.0],
+                "2": [0.0, 1.1, 0.1, 0.0, 0.0],
+                "3": [0.0, -2.0, -2.0, 0.0, 0.0],
+            },
+            process_sd=0.2,
+            observation_sd=0.2,
+            ridge=0.01,
+        )
+        self.assertFalse(_fold_admissible(model))
+        model.coefficients["3"] = [0.0, 0.9, -0.01, 0.0, 0.0]
+        self.assertTrue(_fold_admissible(model))
+
     def test_outputs_preserve_nonverdict_boundary(self):
         result = run_p0_replicate(compact_scenario("r1_smooth_moderate_noise"), replicate=1)
         audit = build_audit([result], margin=0.0)
@@ -101,6 +120,17 @@ class P0HarnessTests(unittest.TestCase):
                 row = next(csv.DictReader(handle))
             self.assertEqual(row["harness_status"], ENGINE_STATUS)
             self.assertEqual(row["verdict_authorized"], "False")
+
+    def test_registry_can_start_from_fresh_replicate_index(self):
+        results = run_registry(
+            load_registry(REGISTRY),
+            replicates=1,
+            scenario_ids={"r1_smooth_moderate_noise"},
+            cases_cap=4,
+            observations_cap=50,
+            replicate_start=101,
+        )
+        self.assertEqual([result["replicate"] for result in results], [101])
 
     def test_too_short_scenario_is_underpowered(self):
         scenario = compact_scenario("r6_fold_strong", observations=6)

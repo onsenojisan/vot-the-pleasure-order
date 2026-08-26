@@ -57,6 +57,24 @@ sensitivity and stable VOT-versus-R6 recovery. This is C1 information only. It
 does not establish improvement until a revised version and full-size recovery
 runs agree.
 
+### Corrected latent-state P0 candidate (`0.1.1`)
+
+Inspection found one rule inconsistency: P0's R6 admissibility check omitted
+the reference rule's pooled mean-linear and mean-cubic sign constraints. The
+corrective version restored those constraints without changing generators,
+truth labels, scores, grids or the zero development margin, and passed all 53
+software tests.
+
+A fresh compact run on replicate indices 101–103 still produced one S0
+false-fold, zero of three recoveries for each weak/narrow fold family, only two
+of three strong VOT recoveries and one of three strong R6 recoveries. D5 also
+remained unstable. The detailed result and the non-quantitative pre-fix
+full-size warning run are recorded in the
+[P0 Candidate Diagnostic](AMENDMENT2_P0_CANDIDATE_DIAGNOSTIC_2026-08-26.md).
+
+The corrected candidate therefore fails C1 two-sided recovery and is stopped
+before quantitative C2. C0 software completion does not clear P0.
+
 ## Required Two-Sided Recovery
 
 Before C2 may be called complete, the same frozen decision rule must recover:
@@ -88,6 +106,10 @@ Every material change after viewing C1/C2 results must:
 Before C3 begins, the author must set an explicit maximum number of further
 material redesign versions. Exceeding that maximum closes the current
 distinctiveness route rather than opening another calibration set.
+
+For the current development cycle, the single post-result corrective version
+was `0.1.1`; that allowance is consumed. Any renewed redesign requires a new
+prospective cap and a separately committed calibration-seed registry.
 
 ## Stop And Reclassification Rule
 

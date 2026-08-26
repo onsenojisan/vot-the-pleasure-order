@@ -73,9 +73,9 @@ Current evidence should be read as bounded:
 
 ## If You Are A Potential Data Collaborator
 
-**Current gate:** the P0 candidate engine has not passed two-sided synthetic
-calibration. This section describes future data fitness; it is not a current
-request for participant data or recruitment.
+**Current gate:** the first P0 candidate failed C1 two-sided synthetic recovery
+and is stopped before quantitative C2. This section describes future data
+fitness; it is not a current request for participant data or recruitment.
 
 Read:
 
@@ -126,6 +126,7 @@ Do not cite any record as proving VOT, proving The Pleasure Order, directly meas
 | [Prospective Study Protocol](AMENDMENT2_PROSPECTIVE_STUDY_PROTOCOL.md) | Safe nonclinical and naturalistic-clinical development routes; no recruitment authorization. |
 | [P0 Implementation Contract](AMENDMENT2_P0_IMPLEMENTATION_CONTRACT.md) | Frozen development choices for the uncalibrated latent-state/VFE/EFE candidate; not a 2B. |
 | [Reference Benchmark](AMENDMENT2_REFERENCE_BENCHMARK_2026-08-26.md) | Failed observed-state engineering baseline and regression targets; not power evidence. |
+| [P0 Candidate Diagnostic](AMENDMENT2_P0_CANDIDATE_DIAGNOSTIC_2026-08-26.md) | C0 software pass, fresh-seed C1 recovery failure and explicit stop boundary. |
 | [P0/P1 Calibration And Stop Rule](AMENDMENT2_P0_CALIBRATION_AND_STOP_RULE.md) | Staged recovery, redesign and reclassification discipline before locked validation or data work. |
 | [Dataset Eligibility Protocol](AMENDMENT2_DATA_ELIGIBILITY_PROTOCOL.md) | Prospective candidate-screening and bounded-search rules. |
 | [Metadata-Only Access Gate](AMENDMENT2_METADATA_ONLY_ACCESS_GATE.md) | No-data-transfer intake and stop rules for request-only candidates. |

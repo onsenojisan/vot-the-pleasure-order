@@ -20,13 +20,14 @@ distinction. `NO AMENDMENT 2 VERDICT` means “no operative 2B,” not “2A is 
 waiting for author approval.”
 
 🟢 **P0 development update (2026-08-26).** The dependency-free reference
-harness now has a documented 20-replicate-per-scenario engineering baseline.
-It recovered the strong shared fold but failed every weak-fold scenario and
-frequently confused S0 switching with a fold. A separate latent-state/VFE/EFE
-P0 candidate engine and development contract have been added to address those
-failures. The new engine is uncalibrated, uses explicit Gaussian and
-empirical-Bayes approximations, and keeps `verdict_authorized=False`. P0, P1,
-locked validation and target-specific 2B remain uncleared.
+harness failed its 20-replicate engineering benchmark at weak-fold recovery and
+S0 specificity. A separate latent-state/VFE/EFE candidate then passed C0
+software checks but failed fresh-seed C1 two-sided recovery: weak folds were
+not recovered, strong-fold recovery and D5 were unstable, and S0 again produced
+a false fold. The candidate is stopped before quantitative C2; the route is
+paused rather than tuned further. `verdict_authorized=False`; P0, P1, locked
+validation and target-specific 2B remain uncleared. See the
+[P0 Candidate Diagnostic](AMENDMENT2_P0_CANDIDATE_DIAGNOSTIC_2026-08-26.md).
 
 🟢 **Dataset-search repair (2026-08-15).** The undocumented earlier openESM
 screen has been replaced by a prospective

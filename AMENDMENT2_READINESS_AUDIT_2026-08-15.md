@@ -119,5 +119,7 @@ A separate P0 candidate engine now implements the development choices in the
 Gaussian latent-state filtering, a Gaussian VFE approximation, multi-step
 risk-plus-ambiguity EFE with habits for R3–R6, and fitted Gaussian pooling for
 R4/R6. Its outputs are explicitly `P0_CANDIDATE_NOT_CALIBRATED` and cannot
-authorize a verdict. P0 remains uncleared until all registered generators are
-recovered two-sidedly under an accepted calibration design.
+authorize a verdict. Version `0.1.1` passed C0 software checks but failed
+fresh-seed C1 two-sided recovery and is stopped before quantitative C2; see the
+[P0 Candidate Diagnostic](AMENDMENT2_P0_CANDIDATE_DIAGNOSTIC_2026-08-26.md).
+P0 remains uncleared.

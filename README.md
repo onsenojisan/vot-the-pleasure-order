@@ -130,10 +130,12 @@ absorption dispositions. The VOT side follows the
 [shared-fold development specification](VOT_SHARED_FOLD_ESTIMATOR_SPEC.md).
 Its first all-scenario engineering benchmark failed at weak-fold recovery and
 S0 specificity. A separate [P0 implementation contract](AMENDMENT2_P0_IMPLEMENTATION_CONTRACT.md)
-and uncalibrated latent-state candidate engine now add Gaussian state inference,
-a VFE approximation, multi-step EFE and fitted R4/R6 pooling. These additions
-do not clear P0/P1, freeze target-specific inference or authorize an Amendment
-2 verdict. See the [engineering benchmark](AMENDMENT2_REFERENCE_BENCHMARK_2026-08-26.md).
+and latent-state candidate added Gaussian state inference, a VFE approximation,
+multi-step EFE and fitted R4/R6 pooling. That candidate passed software tests
+but failed fresh-seed C1 two-sided recovery and is stopped before quantitative
+C2. P0/P1, target-specific inference and Amendment 2 verdict authority remain
+closed. See the [engineering benchmark](AMENDMENT2_REFERENCE_BENCHMARK_2026-08-26.md)
+and [P0 diagnostic](AMENDMENT2_P0_CANDIDATE_DIAGNOSTIC_2026-08-26.md).
 
 Before any target dataset is treated as eligible, the
 [Amendment 2 Data Preflight](AMENDMENT2_DATA_PREFLIGHT.md) requires agent action

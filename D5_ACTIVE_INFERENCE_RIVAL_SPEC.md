@@ -258,7 +258,10 @@ scalar Gaussian latent-state/VFE/EFE increment fixed in the
 multi-step risk-plus-ambiguity policies with empirical habits for R3–R6 and a
 deterministic Gaussian empirical-Bayes hierarchy for R4/R6. It is uncalibrated,
 not an exact-posterior claim, and not target-specific 2B code. Its existence
-does not clear P0 or change `NO AMENDMENT 2 VERDICT`.
+does not clear P0 or change `NO AMENDMENT 2 VERDICT`. Version `0.1.1` passed C0
+software tests but failed fresh-seed C1 recovery and was stopped before
+quantitative C2; see the
+[P0 Candidate Diagnostic](AMENDMENT2_P0_CANDIDATE_DIAGNOSTIC_2026-08-26.md).
 
 `R0` is recorded as a fitted baseline suite rather than a data-generating
 scenario. The development generator coverage is `VOT`, `R1`, `R2`, `S0` and

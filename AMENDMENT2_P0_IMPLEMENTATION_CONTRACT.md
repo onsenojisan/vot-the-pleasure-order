@@ -103,3 +103,11 @@ Before any P0-clearance statement, the implementation must demonstrate:
 5. two-sided recovery diagnostics across every registered generator;
 6. explicit failure rather than a favorable score when a required model is
    unidentified.
+
+## Implementation Outcome
+
+Version `0.1.1-p0-latent` implemented this development contract and passed the
+C0 software suite, but failed fresh-seed C1 two-sided recovery. It is stopped
+before quantitative C2 under the
+[P0 Candidate Diagnostic](AMENDMENT2_P0_CANDIDATE_DIAGNOSTIC_2026-08-26.md).
+The contract remains a record of the attempted increment, not a clearance.

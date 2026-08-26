@@ -173,8 +173,10 @@ latent-state P0 candidate now implements Gaussian state inference, a VFE
 approximation, multi-step risk-plus-ambiguity EFE and fitted R4/R6 pooling under
 the [P0 Implementation Contract](AMENDMENT2_P0_IMPLEMENTATION_CONTRACT.md).
 
-The next step is calibration-only recovery work on every registered generator,
-with S0-versus-fold and weak-fold recovery treated as the primary regression
-tests. P0 and P1 remain uncleared. Until the candidate survives that two-sided
-calibration, a human collection design has no demonstrated ability to answer
-the question whose burden it would impose.
+The candidate subsequently passed C0 software checks but failed fresh-seed C1
+two-sided recovery: S0 specificity, weak-fold sensitivity, strong-fold
+stability and D5 separation did not jointly hold. It is stopped before
+quantitative C2 under the
+[P0 Candidate Diagnostic](AMENDMENT2_P0_CANDIDATE_DIAGNOSTIC_2026-08-26.md).
+P0 and P1 remain uncleared. No human collection design has demonstrated the
+ability to answer the question whose burden it would impose.

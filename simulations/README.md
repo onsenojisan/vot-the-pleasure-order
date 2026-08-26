@@ -8,7 +8,8 @@ completed fitting engine:
 1. registry, access and data-preflight validators;
 2. the two-sided calibration-result summarizer;
 3. a scalar synthetic VOT + R0–R6/S0 reference harness;
-4. a scalar latent-state/VFE/EFE **P0 candidate engine**, not yet calibrated;
+4. a scalar latent-state/VFE/EFE **P0 candidate engine**, stopped after failed
+   C1 recovery;
 5. exact target-specific latent-state VFE/EFE and locked-validation code —
    **not yet implemented**.
 
@@ -37,7 +38,8 @@ python simulations/amendment2_reference_harness.py `
   --scenario vot_shared_fold_strong `
   --cases-cap 4 `
   --observations-cap 50 `
-  --replicates 1 `
+  --replicates 3 `
+  --replicate-start 101 `
   --output reference_results.csv `
   --audit-output reference_audit.json
 ```
@@ -116,6 +118,12 @@ Every output remains `P0_CANDIDATE_NOT_CALIBRATED` and
 `verdict_authorized=False`. The engine is a deterministic Gaussian development
 implementation, not an exact-posterior claim, an operative 2B or a locked
 validation instrument.
+
+Version `0.1.1-p0-latent` restores the R6 mean-geometry constraints used by the
+reference rule and passes 53 software tests. Its fresh-seed compact run still
+failed S0 specificity, weak-fold sensitivity, strong-fold stability and D5
+separation. It is therefore stopped at failed C1 before quantitative C2. See
+the [P0 Candidate Diagnostic](../AMENDMENT2_P0_CANDIDATE_DIAGNOSTIC_2026-08-26.md).
 
 ## Tests
 

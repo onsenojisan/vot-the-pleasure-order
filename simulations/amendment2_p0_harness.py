@@ -53,7 +53,7 @@ except ModuleNotFoundError:  # Direct ``python simulations/...py`` execution.
     from validate_scenario_registry import load_registry, validate_registry
 
 
-ENGINE_VERSION = "0.1-p0-latent"
+ENGINE_VERSION = "0.1.1-p0-latent"
 ENGINE_STATUS = "P0_CANDIDATE_NOT_CALIBRATED"
 MIN_VARIANCE = 1e-4
 MAX_VARIANCE = 1e4
@@ -538,7 +538,9 @@ def _fold_admissible(model: P0Model) -> bool:
     admissible = sum(values[1] > 1.0 and values[2] > 0.0 for values in groups)
     if model.model_id == "VOT":
         return len(groups) == 1 and admissible == 1
-    return admissible / len(groups) >= 0.75
+    mean_linear = sum(values[1] for values in groups) / len(groups)
+    mean_cubic = sum(values[2] for values in groups) / len(groups)
+    return admissible / len(groups) >= 0.75 and mean_linear > 1.0 and mean_cubic > 0.0
 
 
 def _finite(value: float) -> float | None:
@@ -677,6 +679,7 @@ def run_registry(
     scenario_ids: set[str] | None = None,
     cases_cap: int | None = None,
     observations_cap: int | None = None,
+    replicate_start: int = 1,
 ) -> list[dict[str, Any]]:
     validate_registry(registry)
     selected = []
@@ -697,7 +700,7 @@ def run_registry(
     return [
         run_p0_replicate(scenario, replicate, margin)
         for scenario in selected
-        for replicate in range(1, replicates + 1)
+        for replicate in range(replicate_start, replicate_start + replicates)
     ]
 
 
@@ -766,6 +769,7 @@ def _parser() -> argparse.ArgumentParser:
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--audit-output", type=Path)
     parser.add_argument("--replicates", type=int, default=1)
+    parser.add_argument("--replicate-start", type=int, default=1)
     parser.add_argument("--margin", type=float, default=0.0)
     parser.add_argument("--scenario", action="append", dest="scenarios")
     parser.add_argument("--cases-cap", type=int)
@@ -777,6 +781,8 @@ def main() -> int:
     args = _parser().parse_args()
     if args.replicates < 1:
         raise SystemExit("--replicates must be positive")
+    if args.replicate_start < 1:
+        raise SystemExit("--replicate-start must be positive")
     registry = load_registry(args.registry)
     results = run_registry(
         registry,
@@ -785,6 +791,7 @@ def main() -> int:
         scenario_ids=set(args.scenarios) if args.scenarios else None,
         cases_cap=args.cases_cap,
         observations_cap=args.observations_cap,
+        replicate_start=args.replicate_start,
     )
     write_results(args.output, results)
     if args.audit_output:
