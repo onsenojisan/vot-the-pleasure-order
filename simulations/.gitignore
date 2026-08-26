@@ -1,2 +1,9 @@
 __pycache__/
 *.py[cod]
+
+# Re-runnable method-development outputs. Commit bounded reports, not raw
+# per-run CSV/audit files, in this public routing repository.
+reference_benchmark_*.csv
+reference_benchmark_*.json
+p0_*.csv
+p0_*.json

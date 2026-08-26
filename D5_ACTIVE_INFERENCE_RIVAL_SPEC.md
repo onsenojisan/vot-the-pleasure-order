@@ -251,6 +251,18 @@ Its output is therefore marked `METHOD_DEVELOPMENT_ONLY` and
 `verdict_authorized=False`. See the [VOT estimator development specification](VOT_SHARED_FOLD_ESTIMATOR_SPEC.md)
 and [`simulations` README](simulations/README.md).
 
+**P0 candidate note (2026-08-26).** The separate
+[`amendment2_p0_harness.py`](simulations/amendment2_p0_harness.py) now adds the
+scalar Gaussian latent-state/VFE/EFE increment fixed in the
+[P0 Implementation Contract](AMENDMENT2_P0_IMPLEMENTATION_CONTRACT.md). It uses
+multi-step risk-plus-ambiguity policies with empirical habits for R3–R6 and a
+deterministic Gaussian empirical-Bayes hierarchy for R4/R6. It is uncalibrated,
+not an exact-posterior claim, and not target-specific 2B code. Its existence
+does not clear P0 or change `NO AMENDMENT 2 VERDICT`. Version `0.1.1` passed C0
+software tests but failed fresh-seed C1 recovery and was stopped before
+quantitative C2; see the
+[P0 Candidate Diagnostic](AMENDMENT2_P0_CANDIDATE_DIAGNOSTIC_2026-08-26.md).
+
 `R0` is recorded as a fitted baseline suite rather than a data-generating
 scenario. The development generator coverage is `VOT`, `R1`, `R2`, `S0` and
 `R3–R6`.

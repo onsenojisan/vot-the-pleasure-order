@@ -17,7 +17,7 @@ VOT / The Pleasure Order is a testable research program, not a validated distinc
 | measurable order operator | tested and absorbed by the comparator used | evidence against current distinctiveness, not proof that every FEP model absorbs VOT |
 | `D4-dynamics` | frozen and un-run; no eligible target identified in the declared 2026-08-15 search scope | S1 structural evidence only if it passes |
 | `P3` external Ω-related endpoint | not assembled | S2 external alignment only |
-| explicit strong FEP rivals (`D5`) | 2A governance author-approved; a development-only shared-fold VOT + R0–R6/S0 reference harness exists, while exact latent-state/EFE implementation, scenario lock and target-specific 2B remain unfrozen | S3 rival separation only after an operative 2B and a pass |
+| explicit strong FEP rivals (`D5`) | 2A governance author-approved; both the observed-state baseline and latent-state/VFE/EFE candidate failed development recovery, so the route is paused at C1; target-specific inference, scenario lock and 2B remain unfrozen | S3 rival separation only after an operative 2B and a pass |
 | Candidate 2L | auxiliary, design-incomplete, un-runnable | baseline-adjusted future-level prediction only |
 | Candidate 2R | design contract only | S4 change/rate bridge after a separate prospective test |
 

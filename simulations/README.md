@@ -2,13 +2,15 @@
 
 Status: **method development only; no Amendment 2 verdict authorized**
 
-This directory contains four different layers. They must not be treated as one
+This directory contains five different layers. They must not be treated as one
 completed fitting engine:
 
 1. registry, access and data-preflight validators;
 2. the two-sided calibration-result summarizer;
 3. a scalar synthetic VOT + R0–R6/S0 reference harness;
-4. exact target-specific latent-state VFE/EFE and locked-validation code —
+4. a scalar latent-state/VFE/EFE **P0 candidate engine**, stopped after failed
+   C1 recovery;
+5. exact target-specific latent-state VFE/EFE and locked-validation code —
    **not yet implemented**.
 
 ## Reference harness
@@ -36,7 +38,8 @@ python simulations/amendment2_reference_harness.py `
   --scenario vot_shared_fold_strong `
   --cases-cap 4 `
   --observations-cap 50 `
-  --replicates 1 `
+  --replicates 3 `
+  --replicate-start 101 `
   --output reference_results.csv `
   --audit-output reference_audit.json
 ```
@@ -76,6 +79,51 @@ The next implementation step is to replace the reference approximations with
 the exact frozen observation/state-inference and multi-step EFE models, then
 calibrate the structure and D5 absorption rules before any independent locked
 validation registry is opened.
+
+The first all-scenario engineering baseline is recorded in
+[`AMENDMENT2_REFERENCE_BENCHMARK_2026-08-26.md`](../AMENDMENT2_REFERENCE_BENCHMARK_2026-08-26.md).
+At 20 development replicates per scenario, the reference harness recovered the
+strong shared fold but failed every weak-fold scenario and frequently confused
+S0 switching with a fold. Those are regression targets, not an Amendment 2
+result.
+
+## P0 latent-state candidate
+
+`amendment2_p0_harness.py` implements the choices frozen in the
+[`P0 Implementation Contract`](../AMENDMENT2_P0_IMPLEMENTATION_CONTRACT.md):
+
+- scalar Gaussian latent-state inference by an extended-Kalman assumed-density
+  filter;
+- a Gaussian innovation/VFE approximation with separate process and
+  observation noise;
+- risk-plus-ambiguity EFE, empirical habit priors and horizons 1/3 for R3–R6;
+- the one-step nuisance policy retained for VOT and non-active baselines;
+- fitted Gaussian empirical-Bayes partial pooling for R4 and R6;
+- the same chronological partitions and result-contract boundary as the
+  reference harness.
+
+Run a compact all-family smoke test:
+
+```powershell
+python simulations/amendment2_p0_harness.py `
+  simulations/amendment2_scenarios.v0.json `
+  --cases-cap 4 `
+  --observations-cap 50 `
+  --replicates 1 `
+  --output p0_smoke.csv `
+  --audit-output p0_smoke.audit.json
+```
+
+Every output remains `P0_CANDIDATE_NOT_CALIBRATED` and
+`verdict_authorized=False`. The engine is a deterministic Gaussian development
+implementation, not an exact-posterior claim, an operative 2B or a locked
+validation instrument.
+
+Version `0.1.1-p0-latent` restores the R6 mean-geometry constraints used by the
+reference rule and passes 53 software tests. Its fresh-seed compact run still
+failed S0 specificity, weak-fold sensitivity, strong-fold stability and D5
+separation. It is therefore stopped at failed C1 before quantitative C2. See
+the [P0 Candidate Diagnostic](../AMENDMENT2_P0_CANDIDATE_DIAGNOSTIC_2026-08-26.md).
 
 ## Tests
 
