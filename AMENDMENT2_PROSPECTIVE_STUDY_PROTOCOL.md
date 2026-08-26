@@ -167,8 +167,14 @@ cleared: observed state substitutes for latent-state VFE, the action policy is
 a one-step risk-only approximation, and hierarchical R6 is approximated by
 ridge partial pooling.
 
-The next step is to implement the exact latent-state observation/inference
-model and the full multi-step VFE/EFE rival interface under the same budget,
-then calibrate all registered generators without locked seeds. Until that
-implementation survives calibration, a human collection design has no
-demonstrated ability to answer the question whose burden it would impose.
+**Updated 2026-08-26.** The reference harness's all-scenario engineering
+benchmark failed weak-fold sensitivity and S0-switching specificity. A separate
+latent-state P0 candidate now implements Gaussian state inference, a VFE
+approximation, multi-step risk-plus-ambiguity EFE and fitted R4/R6 pooling under
+the [P0 Implementation Contract](AMENDMENT2_P0_IMPLEMENTATION_CONTRACT.md).
+
+The next step is calibration-only recovery work on every registered generator,
+with S0-versus-fold and weak-fold recovery treated as the primary regression
+tests. P0 and P1 remain uncleared. Until the candidate survives that two-sided
+calibration, a human collection design has no demonstrated ability to answer
+the question whose burden it would impose.

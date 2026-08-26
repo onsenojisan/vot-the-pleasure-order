@@ -19,6 +19,15 @@ margin or locked validation exists. The
 distinction. `NO AMENDMENT 2 VERDICT` means “no operative 2B,” not “2A is still
 waiting for author approval.”
 
+🟢 **P0 development update (2026-08-26).** The dependency-free reference
+harness now has a documented 20-replicate-per-scenario engineering baseline.
+It recovered the strong shared fold but failed every weak-fold scenario and
+frequently confused S0 switching with a fold. A separate latent-state/VFE/EFE
+P0 candidate engine and development contract have been added to address those
+failures. The new engine is uncalibrated, uses explicit Gaussian and
+empirical-Bayes approximations, and keeps `verdict_authorized=False`. P0, P1,
+locked validation and target-specific 2B remain uncleared.
+
 🟢 **Dataset-search repair (2026-08-15).** The undocumented earlier openESM
 screen has been replaced by a prospective
 [eligibility protocol](AMENDMENT2_DATA_ELIGIBILITY_PROTOCOL.md), a

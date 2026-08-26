@@ -43,7 +43,10 @@ Read:
 6. [Amendment 2A](AMENDMENT_2A_GOVERNANCE_RULES.md), the
    [2B template](AMENDMENT_2B_EXECUTION_ANNEX.md), and the
    [Dataset Eligibility Protocol](AMENDMENT2_DATA_ELIGIBILITY_PROTOCOL.md)
-7. [Zenodo Records](ZENODO_RECORDS.md)
+7. [P0 Implementation Contract](AMENDMENT2_P0_IMPLEMENTATION_CONTRACT.md),
+   [reference benchmark](AMENDMENT2_REFERENCE_BENCHMARK_2026-08-26.md), and
+   [calibration/stop-rule ledger](AMENDMENT2_P0_CALIBRATION_AND_STOP_RULE.md)
+8. [Zenodo Records](ZENODO_RECORDS.md)
 
 Review priority:
 
@@ -69,6 +72,10 @@ Current evidence should be read as bounded:
 - no public record currently establishes direct Omega measurement, direct pleasure/suffering measurement, direct O/M/A validation, causality, or theory confirmation.
 
 ## If You Are A Potential Data Collaborator
+
+**Current gate:** the P0 candidate engine has not passed two-sided synthetic
+calibration. This section describes future data fitness; it is not a current
+request for participant data or recruitment.
 
 Read:
 
@@ -117,6 +124,9 @@ Do not cite any record as proving VOT, proving The Pleasure Order, directly meas
 | [Amendment 2B](AMENDMENT_2B_EXECUTION_ANNEX.md) | Target-specific execution template; not in force for any dataset. |
 | [Amendment 2 Readiness Audit](AMENDMENT2_READINESS_AUDIT_2026-08-15.md) | Verifies that 2A is operative and identifies what is still missing before any 2B can be approved. |
 | [Prospective Study Protocol](AMENDMENT2_PROSPECTIVE_STUDY_PROTOCOL.md) | Safe nonclinical and naturalistic-clinical development routes; no recruitment authorization. |
+| [P0 Implementation Contract](AMENDMENT2_P0_IMPLEMENTATION_CONTRACT.md) | Frozen development choices for the uncalibrated latent-state/VFE/EFE candidate; not a 2B. |
+| [Reference Benchmark](AMENDMENT2_REFERENCE_BENCHMARK_2026-08-26.md) | Failed observed-state engineering baseline and regression targets; not power evidence. |
+| [P0/P1 Calibration And Stop Rule](AMENDMENT2_P0_CALIBRATION_AND_STOP_RULE.md) | Staged recovery, redesign and reclassification discipline before locked validation or data work. |
 | [Dataset Eligibility Protocol](AMENDMENT2_DATA_ELIGIBILITY_PROTOCOL.md) | Prospective candidate-screening and bounded-search rules. |
 | [Metadata-Only Access Gate](AMENDMENT2_METADATA_ONLY_ACCESS_GATE.md) | No-data-transfer intake and stop rules for request-only candidates. |
 | [2026-08-15 Search Log](AMENDMENT2_DATA_SEARCH_LOG_2026-08-15.md) | Re-runnable openESM/Zenodo search and known-route dispositions; no eligible target identified in its declared scope. |

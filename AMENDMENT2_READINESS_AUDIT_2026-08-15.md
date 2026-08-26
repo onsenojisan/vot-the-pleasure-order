@@ -106,3 +106,18 @@ implement exact latent-state VFE or the full multi-step EFE policy model, and
 its R6 hierarchy is a ridge approximation. P0 therefore remains **not
 cleared**, the scenario registry remains unlocked, and the only permitted
 empirical disposition remains `NO AMENDMENT 2 VERDICT`.
+
+## Second Implementation Note (2026-08-26)
+
+The reference harness has now been run as a 20-replicate-per-scenario
+engineering benchmark. It recovered the easy strong-fold and smooth/jump
+non-fold cases, but failed weak-fold sensitivity and S0-switching specificity.
+The result is recorded as a failed calibration baseline, not as P1 evidence.
+
+A separate P0 candidate engine now implements the development choices in the
+[P0 Implementation Contract](AMENDMENT2_P0_IMPLEMENTATION_CONTRACT.md): scalar
+Gaussian latent-state filtering, a Gaussian VFE approximation, multi-step
+risk-plus-ambiguity EFE with habits for R3–R6, and fitted Gaussian pooling for
+R4/R6. Its outputs are explicitly `P0_CANDIDATE_NOT_CALIBRATED` and cannot
+authorize a verdict. P0 remains uncleared until all registered generators are
+recovered two-sidedly under an accepted calibration design.
